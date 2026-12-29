@@ -4,8 +4,8 @@
   "upstream": "91b5e9642c8087ae45db093d3b081c67cb201726",
   "tested": "0.0.6",
   "pending": {
-    "commit": "87bab6004e4cbcf953847837d02dc80953e8d4a1",
-    "version": "0.9.2",
+    "commit": "b9f31d2ad9aa46f38c56a8466779b515847a1a11",
+    "version": "0.9.3",
     "reason": "version",
     "since": "2026-11-12",
     "merges": false
